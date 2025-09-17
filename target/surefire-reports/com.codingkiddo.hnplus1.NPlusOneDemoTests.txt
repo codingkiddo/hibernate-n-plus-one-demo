@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.codingkiddo.hnplus1.NPlusOneDemoTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.560 s <<< FAILURE! -- in com.codingkiddo.hnplus1.NPlusOneDemoTests
+com.codingkiddo.hnplus1.NPlusOneDemoTests.baselineShowsNPlusOne -- Time elapsed: 0.012 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected N+1-ish behavior (>=6 statements), but got 2 and totalBooks=15 ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.codingkiddo.hnplus1.NPlusOneDemoTests.baselineShowsNPlusOne(NPlusOneDemoTests.java:25)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

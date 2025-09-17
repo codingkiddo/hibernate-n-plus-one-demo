@@ -1,0 +1,5 @@
+com/codingkiddo/hnplus1/domain/Book.class
+com/codingkiddo/hnplus1/domain/Author.class
+com/codingkiddo/hnplus1/Hnplus1Application.class
+com/codingkiddo/hnplus1/repo/AuthorRepository.class
+com/codingkiddo/hnplus1/service/DemoService.class
